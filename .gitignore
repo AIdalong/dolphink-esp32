@@ -1,0 +1,24 @@
+tmp/
+components/
+managed_components/
+build/
+dist/
+.vscode/
+.devcontainer/
+sdkconfig.old
+sdkconfig.backup*
+docs/*.pdf
+dependencies.lock
+.env
+releases/
+main/assets/lang_config.h
+main/mmap_generate_emoji.h
+.DS_Store
+.cache
+*.pyc
+*.bin
+# 字体/开机图是确定性构建输入（由 scripts/ 下生成工具再生成）
+!main/assets/fonts/*.bin
+!main/assets/boot_bg.png
+mmap_generate_*.h
+.clangd
